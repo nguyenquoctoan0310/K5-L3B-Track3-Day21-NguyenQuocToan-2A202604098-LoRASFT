@@ -3,7 +3,7 @@
 Nhóm: Nguyễn Quốc Toàn (cá nhân) · Máy: Colab T4 (fp16) · Adapter: live do tôi train trên Colab
 Đường: LogiX · Model: Qwen/Qwen3-0.6B
 Repo: K5-L3B-Track3-Day21-NguyenQuocToan-2A202604098-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF (Google Drive): https://drive.google.com/drive/folders/1wj-AzfwFKikTrWZpdKchVmEENNh5YkC3?usp=sharing · https://drive.google.com/drive/folders/1CLVGuPDU_nC7n-8Ie5jzBsHknV-urGFq?usp=sharing · Công cụ AI đã dùng: Claude Code (viết notebook Colab, đọc kết quả, soạn báo cáo; mọi số lấy từ `results/`)
+Link (Google Drive): adapter `n21-lora` https://drive.google.com/drive/folders/1CLVGuPDU_nC7n-8Ie5jzBsHknV-urGFq?usp=sharing · GGUF (Q8_0, Q4_K_M) https://drive.google.com/drive/folders/1DJ-2avW8EOanuTMOuPdLJGSg1qywrQOH?usp=sharing · cả thư mục `lab21` https://drive.google.com/drive/folders/1wj-AzfwFKikTrWZpdKchVmEENNh5YkC3?usp=sharing · Công cụ AI đã dùng: Claude Code (viết notebook Colab, đọc kết quả, soạn báo cáo; mọi số lấy từ `results/`)
 
 ## 1 · Mask audit
 Ở mode `decision`, chỉ 37/1194 token (3,1%) mang loss: một khối `<tool_call>…</tool_call><|im_end|>` của quyết định cuối. System prompt, câu người dùng, các lượt gọi tool trước và mọi `<tool_response>` chỉ là context. Tool result bị loại vì đó là output của database chứ không phải của model; train lên nó sẽ dạy model tự bịa observation. Prompt lúc inference là prefix của text train (`prompt_alignment_ok: true`).
