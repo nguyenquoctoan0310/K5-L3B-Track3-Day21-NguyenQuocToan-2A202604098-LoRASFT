@@ -4,7 +4,7 @@ Tên nhóm: cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NguyenQuocToan-
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Quốc Toàn (trưởng nhóm) | 2A202604098 | làm toàn bộ (CP1–CP4, báo cáo) | [có / chưa] |
+| 1 | Nguyễn Quốc Toàn (trưởng nhóm) | 2A202604098 | làm toàn bộ (CP1–CP4, báo cáo) | có |
 
 # Cá nhân
 
