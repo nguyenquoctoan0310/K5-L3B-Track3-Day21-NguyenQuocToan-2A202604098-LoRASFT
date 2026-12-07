@@ -1,0 +1,22 @@
+
+[1m== train ('tool',) · r=16 α=32 lr=0.0002 epochs=1.0 → adapters/n21-lora ==[0m
+device: Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)
+dataset: {"read": 1058, "after_verdict_filter": 782, "after_dedupe": 727, "rows": 1040, "tokens": 1118648, "supervised_tokens": 34400, "supervised_share": 0.0308}
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<02:16,  2.28it/s]Loading weights:  13%|█▎        | 39/311 [00:00<00:02, 93.85it/s]Loading weights:  26%|██▋       | 82/311 [00:00<00:01, 179.11it/s]Loading weights:  40%|████      | 125/311 [00:00<00:00, 244.52it/s]Loading weights:  55%|█████▍    | 171/311 [00:00<00:00, 298.83it/s]Loading weights:  71%|███████   | 221/311 [00:00<00:00, 346.80it/s]Loading weights:  85%|████████▌ | 265/311 [00:01<00:00, 367.91it/s]Loading weights:  99%|█████████▊| 307/311 [00:01<00:00, 381.10it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 265.66it/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+trainable params: 10,092,544 / 606,142,464 (1.67%)
+  0%|          | 0/130 [00:00<?, ?it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s][AFetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1206.94it/s]
+
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s][AFetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1553.94it/s]
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s][AFetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1243.59it/s]
+  1%|          | 1/130 [00:09<20:59,  9.76s/it]  2%|▏         | 2/130 [00:14<14:24,  6.75s/it]  2%|▏         | 3/130 [00:19<12:16,  5.80s/it][W1207 17:45:30.336179937 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1614807040 bytes (free: 1050476544, total: 15637086208).
+  3%|▎         | 4/130 [00:24<11:52,  5.66s/it]  4%|▍         | 5/130 [00:30<12:00,  5.77s/it]  step 5/130  loss 0.6449  eta 12.8 min
+                                                 4%|▍         | 5/130 [00:30<12:00,  5.77s/it][W1207 17:45:40.716167005 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1736441856 bytes (free: 48037888, total: 15637086208).
+  5%|▍         | 6/130 [00:36<11:52,  5.75s/it]  5%|▌         | 7/130 [00:42<11:59,  5.85s/it]  6%|▌         | 8/130 [00:47<11:25,  5.62s/it]  7%|▋         | 9/130 [00:53<11:25,  5.66s/it]  8%|▊         | 10/130 [00:58<11:19,  5.66s/it]{'loss': '0.6449', 'grad_norm': '3.31', 'learning_rate': '8e-05', 'epoch': '0.03846'}
+  step 10/130  loss 0.3369  eta 11.8 min
+                                                  8%|▊         | 10/130 [00:58<11:19,  5.66s/it]  8%|▊         | 11/130 [01:04<11:08,  5.62s/it]
