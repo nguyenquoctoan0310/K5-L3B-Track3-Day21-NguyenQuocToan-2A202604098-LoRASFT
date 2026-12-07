@@ -3,7 +3,7 @@
 Nhóm: Nguyễn Quốc Toàn (cá nhân) · Máy: Colab T4 (fp16) · Adapter: live do tôi train trên Colab
 Đường: LogiX · Model: Qwen/Qwen3-0.6B
 Repo: K5-L3B-Track3-Day21-NguyenQuocToan-2A202604098-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: Google Drive `MyDrive/lab21/adapters/n21-lora` và `MyDrive/lab21/gguf` (link chia sẻ: LINK_DRIVE) · Công cụ AI đã dùng: Claude Code (viết notebook Colab, đọc kết quả, soạn báo cáo; mọi số lấy từ `results/`)
+Link adapter / GGUF: https://drive.google.com/drive/folders/1wj-AzfwFKikTrWZpdKchVmEENNh5YkC3?usp=sharing (thư mục `adapters/n21-lora` và `gguf/`) · Công cụ AI đã dùng: Claude Code (viết notebook Colab, đọc kết quả, soạn báo cáo; mọi số lấy từ `results/`)
 
 ## 1 · Mask audit
 Ở mode `decision`, chỉ 37/1194 token (3,1%) mang loss: một khối `<tool_call>…</tool_call><|im_end|>` của quyết định cuối. System prompt, câu người dùng, các lượt gọi tool trước và mọi `<tool_response>` chỉ là context. Tool result bị loại vì đó là output của database chứ không phải của model; train lên nó sẽ dạy model tự bịa observation. Prompt lúc inference là prefix của text train (`prompt_alignment_ok: true`).
